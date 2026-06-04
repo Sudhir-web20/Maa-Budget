@@ -1,0 +1,6 @@
+{
+  "name": "MaaBudget",
+  "description": "A warm, simple, large-text expense tracker designed for seniors to easily log and track monthly budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
